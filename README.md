@@ -1,0 +1,1 @@
+# skrip-gis-ndbi
